@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boscan Taxes</title>
+
+<meta name="description" content="Contador bilingüe en Utah. Servicios de impuestos, ITIN, bookkeeping y nómina para empresas e individuos. Llámanos ahora al (385) 352-6954.">
+<meta name="author" content="Boscan Taxes">
+<link rel="canonical" href="https://boscant.kembassy.org/">
+<meta name="keywords" content="taxes, ITIN, payroll, creación de empresas, reembolso, contador en Utah, accountant near me in Utah, Estados Unidos">
+
+<meta property="og:title" content="Boscan Taxes | Contador Público en Utah">
+<meta property="og:description" content="Contador bilingüe en Utah. Servicios de impuestos, ITIN, bookkeeping y nómina para empresas e individuos. Llámanos ahora al (385) 352-6954.">
+<meta property="og:image" content="https://boscant.kembassy.org/logo.png">
+<meta property="og:url" content="https://boscant.kembassy.org/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Boscan Taxes | Contador Público en Utah">
+<meta name="twitter:description" content="Contador bilingüe en Utah. Servicios de impuestos, ITIN, bookkeeping y nómina para empresas e individuos. Llámanos ahora al (385) 352-6954.">
+<meta name="twitter:image" content="https://boscant.kembassy.org/logo.png">
+<link rel="icon" href="favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script>
+        // Google Analytics
+        // (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+        // (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+        // m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+        // })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+        // ga('create', 'UA-XXXXX-Y', 'auto');
+        // ga('send', 'pageview');
+    </script>
+    <script>
+        // Facebook Pixel Code
+        // !function(f,b,e,v,n,t,s)
+        // {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        // n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        // if(!f._fbq)f._fbq=n;n.push=n.loaded=!0;n.version='2.0';
+        // n.queue=[];t=b.createElement(e);t.async=!0;
+        // t.src=v;s=b.getElementsByTagName(e)[0];
+        // s.parentNode.insertBefore(t,s)}(window, document,'script',
+        // 'https://connect.facebook.net/en_US/fbevents.js');
+        // fbq('init', '{your-pixel-id}');
+        // fbq('track', 'PageView');
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A0A0A;
+            color: #E5E7EB; /* gray-200 */
+        }
+        #ai-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            opacity: 0.25;
+        }
+        .content-section {
+            position: relative;
+            z-index: 1;
+        }
+        .scroll-fade {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.165, 0.84, 0.44, 1), transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .scroll-fade.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .tech-gradient-text {
+            background: linear-gradient(90deg, #6366F1, #A855F7, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-primary {
+            @apply px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg shadow-lg hover:bg-indigo-700 transition-all duration-300 transform hover:scale-105;
+        }
+        .btn-secondary {
+            @apply px-6 py-3 bg-gray-700/50 text-gray-200 font-semibold rounded-lg hover:bg-gray-600/50 transition-all duration-300 transform hover:scale-105;
+        }
+        .pricing-card {
+            @apply bg-gray-900/50 backdrop-blur-sm border border-gray-700 rounded-2xl p-8 flex flex-col h-full;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 40px rgba(79, 70, 229, 0.3);
+        }
+
+/*=========================FOOTER================================*/
+
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        /*:::::Pie de Pagina:::::*/
+        .pie-pagina {
+            width: 100%;
+            background-color: #111826;
+            border-top: 4px solid #818cf7; /*Línea violeta en la parte superior*/
+            /*background-color: #0a141d;*/
+            /*border-top: 4px solid #cca64e; Línea dorada en la parte superior*/
+        }
+
+        .pie-pagina .grupo-1 {
+            width: 100%;
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 50px;
+            padding: 45px 0;
+        }
+
+        .pie-pagina .grupo-1 .box figure {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .pie-pagina .grupo-1 .box figure img {
+            width: 250px;
+        }
+
+        .pie-pagina .grupo-1 .box h2 {
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-size: 20px;
+        }
+
+        .pie-pagina .grupo-1 .box p {
+            color: #efefef;
+            margin-bottom: 10px;
+        }
+
+        .pie-pagina .grupo-1 .red-social a {
+            display: inline-block;
+            text-decoration: none;
+            width: 90px;
+            height: 90px;
+            line-height: 45px;
+            color: #ffffff;
+            margin-right: 10px;
+            background-color: #111826;
+            /*background-color: #0d2033;*/
+            border-radius: 50%;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .pie-pagina .grupo-1 .red-social a:hover {
+            background-color: #111826;
+            /*background-color: #0d6efd; Color primary de Bootstrap */
+            /*color: #818cf7;*/
+            color: #ffffff;
+        }
+
+        .pie-pagina .grupo-2 {
+            background-color: #0a0a0a;
+            /*background-color: #0d6efd;*/
+            padding: 15px 10px;
+            text-align: center;
+            color: #818cf7;
+            /*color: #ffffff;*/
+        }
+
+        .pie-pagina .grupo-2 small {
+            font-size: 15px;
+        }
+
+        /* Adaptación para pantallas pequeñas */
+        @media screen and (max-width: 800px) {
+            .pie-pagina .grupo-1 {
+                width: 90%;
+                grid-template-columns: 1fr;
+                grid-gap: 30px;
+                padding: 35px 0;
+            }
+        }
+
+</style>
+</head>
+
+<body class="antialiased">
+
+    <canvas id="ai-canvas"></canvas>
+
+    <div class="relative overflow-x-hidden">
+
+        <section id="inicio" class="content-section min-h-screen flex items-center justify-center px-4 md:px-8 py-20">
+            <div class="text-center max-w-4xl mx-auto">            
+                <a href="https://wa.link/adv2hf">
+                    <img src="logo.png" alt="Logo de Boscan Taxes" 
+                    class="w-24 h-24 md:w-28 md:h-28 rounded-full 
+                    mx-auto mb-8 border-4 border-gray-700 shadow-2xl"></a>
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tighter mb-4 scroll-fade">
+                    Boscan Taxes<br>
+                    <span class="tech-gradient-text"><i>creando soluciones</i></span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 scroll-fade" style="transition-delay: 150ms;">
+                    Preparador de Impuestos reconocido por: IRS, AFSP, CAA. 
+                    <br>Servicios a empresas y personas: Taxes, Sales Tax, ITIN, 
+                    <br>bookkeeping, nómina, creación de empresas, etc. 
+                    <br>Atención 100% en español. We also speak English.
+                </p>
+                              
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 scroll-fade" style="transition-delay: 300ms;">
+                    <a href="https://wa.link/adv2hf" 
+                    class="btn-secondary w-full sm:w-auto">
+                    <span class="tech-gradient-text font-bold text-lg">
+                    Contáctanos por WhatsApp</span>
+                </a>
+                </div>
+            </div>
+        
+        </section>
+
+        <section id="sobre-mi" class="content-section py-20 md:py-32 px-4 md:px-8">
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="scroll-fade">
+                    <img src="boscan_taxes_ceo.png" alt="Foto de CEO en un entorno tecnológico" class="rounded-2xl shadow-2xl w-full h-auto object-cover">
+                </div>
+                <div class="scroll-fade" style="transition-delay: 150ms;">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">
+                        Hola, soy <span class="text-indigo-400">Carlos Luis Boscan</span></h2>
+                    <p class="text-gray-400 text-lg mb-6 leading-relaxed">
+                        Soy el fundador y dueño de Boscan Taxes, preparador
+                        de impuestos con más de 15 años de experiencia en el ramo. 
+                        Dirijo mi propio escritorio contable en Utah, en el que 
+                        atendemos en español e inglés.
+                        Entiendo las 
+                        necesidades del inmigrante latino, porque también recorrí 
+                        ese camino. Cada etapa me enseñó a ofrecer no solo soluciones 
+                        contables, sino soporte real, con empatía y confianza, 
+                        basado en mi experiencia.                      
+                    </p>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        Nuestra misión es clara: Ayudamos a empresas y personas a 
+                        tener éxito en los Estados Unidos. Creemos firmemente que: 
+                        "el sueño americano solo se consigue emprendiendo". 
+                        Estamos listos para ayudarte. Contáctanos por WhatsApp.                      
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 scroll-fade" style="transition-delay: 300ms;">
+                        <a href="https://wa.link/adv2hf" 
+                        class="btn-secondary w-full sm:w-auto">
+                        <span class="tech-gradient-text font-bold text-lg">
+                        WhatsApp</span>
+                        </a>
+                    </div>    
+
+                </div>
+            </div>
+        </section>        
+
+<!-- Sección de Servicios cuatro cuadrantes -->
+<!-- Titulo de Servicios -->
+<section id="consultoria" class="content-section py-20 md:pb-32 pt-10 md:pt-16 px-4 md:px-8 bg-black/20">
+    <div class="max-w-6xl mx-auto">     
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 scroll-fade">
+                <span class="text-indigo-400">Nuestros Servicios</span></h2>                      
+            <p class="text-xl font-bold text-white max-w-2xl mx-auto scroll-fade" style="transition-delay: 150ms;">
+            Brindamos Soluciones a Empresas y Personas</p>
+        </div>
+
+<!-- Servicio 1 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+            <div class="pricing-card ring-2 ring-indigo-500 relative scroll-fade" style="transition-delay: 150ms;">
+                <div class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 px-4 py-1 bg-indigo-600 text-white text-sm font-semibold rounded-full">
+                    T a x e s</div>
+                <h3 class="text-2xl font-bold mb-2 text-indigo-300">
+                    Desde US$ 120</h3>
+                <p class="text-4xl md:text-5xl font-extrabold mb-6">
+                    Taxes</p>
+                <ul class="space-y-4 text-gray-300 mb-8 flex-grow">
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Registro Contable</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Declaraciones Periódicas</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Renta Anual</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Para Empresas y Personas</li>
+                </ul>
+                <a href="https://wa.link/adv2hf" class="btn-secondary mt-auto w-full text-center">
+                    Contáctanos</a>
+            </div>
+
+<!-- Servicio 2 -->
+            <div class="pricing-card ring-2 ring-indigo-500 relative scroll-fade" style="transition-delay: 150ms;">
+                <div class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 px-4 py-1 bg-indigo-600 text-white text-sm font-semibold rounded-full">
+                    Bookkeeping</div>
+                <h3 class="text-2xl font-bold mb-2 text-indigo-300">
+                    Libros Contables</h3>
+                <p class="text-4xl md:text-5xl font-extrabold mb-6">
+                    Bookkeeping</p>
+                <ul class="space-y-4 text-gray-300 mb-8 flex-grow">
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Teneduría de Libros</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Conciliación Bancaria</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Libro Mayor</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Estados Financieros</li>
+                </ul>
+                <a href="https://wa.link/adv2hf" class="btn-primary mt-auto w-full text-center">
+                    Contáctanos</a>
+            </div>
+
+<!-- Servicio 3 -->            
+            <div class="pricing-card ring-2 ring-indigo-500 relative scroll-fade" style="transition-delay: 150ms;">
+                <div class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 px-4 py-1 bg-indigo-600 text-white text-sm font-semibold rounded-full">
+                    Creación de Empresa</div>
+                <h3 class="text-2xl font-bold mb-2 text-indigo-300">
+                    En 50 Estados</h3>
+                <p class="text-4xl md:text-5xl font-extrabold mb-6">
+                    Creación de Empresa</p>
+                <ul class="space-y-4 text-gray-300 mb-8 flex-grow">
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Creamos Empresas en los 50 Estados de EEUU
+                        <br>Incluye Registro en: Dpto. de Comercio del Estado, en IRS, 
+                        en la Entidad Ente Tributario del estado correspondiente,
+                        Operational Agreement, Balance de apertura contable.
+                    </li>                                    
+                </ul>
+                <a href="https://wa.link/adv2hf" class="btn-secondary mt-auto w-full text-center">
+                    Contáctanos</a>
+            </div>
+
+<!-- Servicio 4 -->
+            <div class="pricing-card ring-2 ring-indigo-500 relative scroll-fade" style="transition-delay: 150ms;">
+                <div class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 px-4 py-1 bg-indigo-600 text-white text-sm font-semibold rounded-full">
+                    Imagen de Marca</div>
+                <h3 class="text-2xl font-bold mb-2 text-indigo-300">
+                    Branding</h3>
+                <p class="text-4xl md:text-5xl font-extrabold mb-6">
+                     Desarrollo Web. Chatbot. Branding</p>
+                <ul class="space-y-4 text-gray-300 mb-8 flex-grow">
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Desarrollo de website, incluye email de empresa</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Implementación de Chatbot de Soporte 24/7</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Logo, colores, tipografía</li>
+                    <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        Naming: asesoría sobre nombre de empresa y url con visibilidad seo</li>                   
+                </ul>
+                <a href="https://wa.link/adv2hf" class="btn-secondary mt-auto w-full text-center">
+                    Contáctanos</a>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- Sección de CTA -->
+<section id="servicios" class="content-section py-20 md:py-32 px-4 md:px-8 bg-black/20">
+  <div class="max-w-4xl mx-auto text-center">
+    
+    <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-12 scroll-fade">
+      <span class="text-white">
+        Contacto 
+      </span>
+    </h2>
+
+    <div class="flex flex-col items-center scroll-fade">      
+
+        <p class="text-white text-2xl md:text-3xl font-semibold max-w-2xl mx-auto">
+        Contáctanos para conocer tu empresa y adaptarnos a tus necesidades y 
+        presupuesto. No hay tasas, ni cobros sorpresa o cargos escondidos. Pagarás 
+        lo que está en el presupuesto.
+        </p>
+    
+    <!--nuevo -->
+    <a href="https://wa.link/adv2hf" class="block no-underline">
+    <h3 class="text-2xl font-bold tech-gradient-text mb-4">
+        Nuestra comunicación por WhatsApp 
+        <br>es 100% fluida.
+    </h3>
+
+    <div class="mb-6">
+        <!-- Ícono de WhatsApp SVG con degradado -->
+        <!-- Se ha incrustado el degradado del CSS .tech-gradient-text (colores: #6366F1, #A855F7, #EC4899) -->
+        <svg class="w-20 h-20 mx-auto" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="whatsapp-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#6366F1;stop-opacity:1" />
+                    <stop offset="50%" style="stop-color:#A855F7;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#EC4899;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+            <path fill="url(#whatsapp-gradient)" d="M20.52 3.48A11.77 11.77 0 0 0 12 0a11.94 11.94 0 0 0-10.5 17.68L0 24l6.49-1.71A12 12 0 0 0 24 12a11.77 11.77 0 0 0-3.48-8.52zM12 21.56a9.55 9.55 0 0 1-4.89-1.34l-.35-.2-3.85 1L4 17.23l-.22-.38a9.53 9.53 0 0 1-1.32-4.86 9.63 9.63 0 0 1 9.64-9.64 9.4 9.4 0 0 1 6.81 2.82A9.4 9.4 0 0 1 21.6 12a9.63 9.63 0 0 1-9.6 9.56zm5.43-7.18c-.29-.15-1.71-.85-1.97-.95s-.46-.15-.65.15-.74.95-.91 1.15-.34.22-.63.07a7.78 7.78 0 0 1-2.29-1.41 8.54 8.54 0 0 1-1.57-1.94c-.17-.29 0-.45.13-.6.13-.13.29-.34.43-.51a2 2 0 0 0 .29-.48.54.54 0 0 0 0-.51c-.07-.15-.65-1.57-.89-2.17s-.46-.48-.65-.48h-.55a1.07 1.07 0 0 0-.76.35A3.19 3.19 0 0 0 7 9.19a5.52 5.52 0 0 0 1.14 3.08c1.32 1.8 3.23 3.15 5.54 3.91a18.81 18.81 0 0 0 1.89.57 4.56 4.56 0 0 0 2.08.13c.64-.1 1.71-.7 1.95-1.39a2.43 2.43 0 0 0 .17-1.39c-.07-.13-.27-.2-.56-.35z"/>
+        </svg>
+    </div>
+    </a>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 scroll-fade" style="transition-delay: 300ms;">
+    <a href="https://wa.link/adv2hf" 
+        class="btn-secondary w-full sm:w-auto">
+        <span class="tech-gradient-text font-bold text-lg">
+        WhatsApp</span>
+    </a>
+    </div>
+
+    </div>   
+    </div>
+  </div>
+</section>
+        
+<!-- Más Sobre Nosotros -->
+    <section id="youtube" class="content-section py-20 md:py-32 px-4 md:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-6">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight scroll-fade">
+                    Más Sobre Nosotros</h2>
+                <p class="text-lg text-gray-400 max-w-2xl mx-auto mt-4 scroll-fade" style="transition-delay: 150ms;">
+                    Estamos presencialmente en oficina, en eventos, 
+                    o a distancia de un clic.
+                    <br>Agendamos citas virtuales o presenciales
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-6">
+                <div class="bg-gray-900 rounded-lg overflow-hidden group scroll-fade">
+                    <a href="preparador_impuestos_irs.jpg" target="_blank" rel="noopener noreferrer">
+                        <img src="preparador_impuestos_irs.jpg" alt="Preparador de Impuestos_IRS" 
+                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    </a>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-gray-200">
+                            <a href="https://www.tiktok.com/@naceycrece/video/7328510419314904366" target="_blank" rel="noopener noreferrer">
+                            Reconocimiento del IRS -
+                            <br>Programa de Temporada Anual de Declaraciones
+                            </a>
+                        </h3>
+                    </div>
+                </div>
+            
+                <div class="bg-gray-900 rounded-lg overflow-hidden group scroll-fade" style="transition-delay: 150ms;">
+                    <a href="https://www.facebook.com/boscantaxes/" target="_blank" rel="noopener noreferrer">
+                        <img src="facebook_oficial.jpeg" alt="Facebook Oficial" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-5">
+                        <h3 class="font-bold text-lg text-gray-200">
+                            Facebook Oficial
+                        </h3>
+                        </div>
+                    </a>
+                </div>
+            
+                <div class="bg-gray-900 rounded-lg overflow-hidden group scroll-fade" style="transition-delay: 150ms;">
+                    <a href="https://www.facebook.com/boscantaxes/posts/541813184876791/" target="_blank" rel="noopener noreferrer">
+                        <img src="facebook_estimacion_impuestos.jpeg" alt="Facebook Oficial" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-5">
+                        <h3 class="font-bold text-lg text-gray-200">
+                            Recomendaciones sobre estimación de impuestos IRS
+                        </h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 scroll-fade" style="transition-delay: 300ms;">
+                <a href="https://wa.link/adv2hf" 
+                class="btn-secondary w-full sm:w-auto">
+                <span class="tech-gradient-text font-bold text-lg">
+                Contáctanos</span>
+                </a>
+            </div>     
+
+        </div>
+    </section>             
+
+<!-- Agenda Tu Cita -->
+    <section id="reserva" class="content-section py-4 md:py-32 px-4 md:px-8 bg-black/20">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight scroll-fade">
+                Agenda tu cita en 2 pasos</h2>               
+            <p class="text-lg text-white font-bold mt-2 mb-4 scroll-fade" style="transition-delay: 150ms;">
+                Nuestras citas pueden ser virtuales o presenciales</p>
+            <div class="grid sm:grid-cols-2 gap-6 scroll-fade" style="transition-delay: 300ms;">
+                <a href="https://wa.link/adv2hf" 
+                    class="bg-gray-800 py-2 px-8 rounded-lg hover:bg-gray-700 transition-colors duration-300">
+                    <h3 class="text-xl font-bold mb-2">Paso 1: Prepara la información</h3>
+                    <p class="text-gray-400">Reune la información financiera<br> 
+                        que tengas a mano.</p>
+                </a>
+            <a href="https://wa.link/adv2hf" 
+                class="bg-gray-800 py-2 px-8 rounded-lg hover:bg-gray-700 transition-colors duration-300">
+                    <h3 class="text-xl font-bold mb-2">Paso 2: Agenda una cita</h3>
+                    <p class="text-gray-400">Envía un mensaje y<br>
+                    sugiere un horario<br>(las mañanas o tardes)</p>
+            </a>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 scroll-fade mt-4" style="transition-delay: 300ms;">
+                <a href="https://wa.link/adv2hf" 
+                class="btn-secondary w-full sm:w-auto">
+                <span class="tech-gradient-text font-bold text-lg">
+                Contáctanos por WhatsApp Ahora</span>
+            </a>
+            </div>
+        </div>
+        </section>
+
+    <!-- Footer -->
+    <footer class="pie-pagina">
+        <div class="grupo-1">
+            <div class="box">
+                <h2>DIRECCIÓN Y TELÉFONO</h2>
+                <p>Dirección: 231 E 400 S, #340, Salt Lake City,<br> 
+                UT 84111<br>Teléfono: (385) 352-6954
+                <br>office@boscantaxes.com    
+                </p>
+            </div>
+        
+        <div class="box">
+                <h2 class="text-white">HORARIOS DE OFICINA</h2>
+                    <div class="d-flex flex-column">
+                        <a href="#" class="text-white text-decoration-none">
+                            Enero a Abril: 7am - 9 pm</a><br>
+                        <a href="#" class="text-white text-decoration-none">
+                            Mayo a Diciembre: 9am - 6pm</a><br>                        
+                        <a href="#" class="text-white text-decoration-none">
+                            Domingos: Cerrado</a>
+                    </div>
+        </div>       
+
+        <div class="box">
+                <h2>CONTACTO</h2>
+                <div class="red-social d-flex gap-2 justify-center"> 
+                    <a href="https://www.facebook.com/boscantaxes/">
+                        <img src="facebook.png" width="120" height="120">
+                    </a>
+                    <a href="https://wa.link/adv2hf">
+                        <img src="whatsapp.png" width="120" height="120">
+                    </a>
+                </div>
+        </div>    
+
+        </div>
+        <div class="grupo-2"> 
+            <small><a href="#" 
+            style="text-decoration: none;">
+            &copy 2025 Boscan Taxes | Derechos Reservados</a></small>
+        </div>
+        </div>
+
+    <script>
+        // --- Scroll Fade-in Animation ---
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.scroll-fade').forEach(el => {
+            observer.observe(el);
+        });
+
+        // --- Three.js AI Atom Animation ---
+        let scene, camera, renderer, particles, lines;
+        const particleCount = 100;
+        const connectionDistance = 150;
+        let mouseX = 0, mouseY = 0;
+        let windowHalfX = window.innerWidth / 2;
+        let windowHalfY = window.innerHeight / 2;
+
+        function init() {
+            const canvas = document.getElementById('ai-canvas');
+            scene = new THREE.Scene();
+            
+            camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 1, 10000);
+            camera.position.z = 500;
+
+            renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+
+            const positions = new Float32Array(particleCount * 3);
+            const velocities = [];
+
+            for (let i = 0; i < particleCount; i++) {
+                positions[i * 3] = (Math.random() * 2 - 1) * 500;
+                positions[i * 3 + 1] = (Math.random() * 2 - 1) * 500;
+                positions[i * 3 + 2] = (Math.random() * 2 - 1) * 500;
+
+                velocities.push({
+                    x: (Math.random() - 0.5) * 0.5,
+                    y: (Math.random() - 0.5) * 0.5,
+                    z: (Math.random() - 0.5) * 0.5
+                });
+            }
+
+            const geometry = new THREE.BufferGeometry();
+            geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+            geometry.velocities = velocities;
+
+            const material = new THREE.PointsMaterial({ color: 0x8A2BE2, size: 2, transparent: true, opacity: 0.8 });
+            particles = new THREE.Points(geometry, material);
+            scene.add(particles);
+
+            const lineMaterial = new THREE.LineBasicMaterial({ color: 0x4F46E5, transparent: true, opacity: 0.3 });
+            const lineGeometry = new THREE.BufferGeometry();
+            lines = new THREE.LineSegments(lineGeometry, lineMaterial);
+            scene.add(lines);
+
+            document.addEventListener('mousemove', onDocumentMouseMove, false);
+            window.addEventListener('scroll', onWindowScroll, false);
+            window.addEventListener('resize', onWindowResize, false);
+        }
+
+        function onWindowResize() {
+            windowHalfX = window.innerWidth / 2;
+            windowHalfY = window.innerHeight / 2;
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        }
+
+        function onDocumentMouseMove(event) {
+            mouseX = (event.clientX - windowHalfX) * 0.1;
+            mouseY = (event.clientY - windowHalfY) * 0.1;
+        }
+        
+        function onWindowScroll() {
+            const scrollY = window.scrollY;
+            camera.position.z = 500 - scrollY * 0.3;
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const positions = particles.geometry.attributes.position.array;
+            const velocities = particles.geometry.velocities;
+            const linePositions = [];
+
+            for (let i = 0; i < particleCount; i++) {
+                positions[i * 3] += velocities[i].x;
+                positions[i * 3 + 1] += velocities[i].y;
+                positions[i * 3 + 2] += velocities[i].z;
+
+                if (positions[i * 3 + 1] < -500 || positions[i * 3 + 1] > 500) velocities[i].y = -velocities[i].y;
+                if (positions[i * 3] < -500 || positions[i * 3] > 500) velocities[i].x = -velocities[i].x;
+                if (positions[i * 3 + 2] < -500 || positions[i * 3 + 2] > 500) velocities[i].z = -velocities[i].z;
+
+                for (let j = i + 1; j < particleCount; j++) {
+                    const dx = positions[i * 3] - positions[j * 3];
+                    const dy = positions[i * 3 + 1] - positions[j * 3 + 1];
+                    const dz = positions[i * 3 + 2] - positions[j * 3 + 2];
+                    const dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+                    
+                    if (dist < connectionDistance) {
+                        linePositions.push(positions[i * 3], positions[i * 3 + 1], positions[i * 3 + 2]);
+                        linePositions.push(positions[j * 3], positions[j * 3 + 1], positions[j * 3 + 2]);
+                    }
+                }
+            }
+            
+            lines.geometry.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3));
+            particles.geometry.attributes.position.needsUpdate = true;
+
+            // Optional rotation effect based on mouse movement
+            // scene.rotation.y += ( mouseX * 0.00005 - scene.rotation.y ) * 0.1;
+            // scene.rotation.x += ( mouseY * 0.00005 - scene.rotation.x ) * 0.1;
+
+            renderer.render(scene, camera);
+        }
+
+        if (window.WebGLRenderingContext) {
+            init();
+            animate();
+        } else {
+            console.warn('WebGL is not supported in this browser.');
+        }
+
+    </script>
+    </body>
+</html>
